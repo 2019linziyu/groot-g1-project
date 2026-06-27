@@ -1,0 +1,1337 @@
+{
+  "seed": 20260623,
+  "steps": 80,
+  "action_horizon": 16,
+  "sample": {
+    "apple": [
+      5,
+      10,
+      25,
+      71,
+      145,
+      146,
+      198,
+      201,
+      255,
+      270
+    ],
+    "pear": [
+      326,
+      404,
+      416,
+      427,
+      435,
+      436,
+      452,
+      487,
+      514,
+      546
+    ],
+    "grapes": [
+      585,
+      588,
+      603,
+      619,
+      629,
+      637,
+      651,
+      704,
+      790,
+      791
+    ],
+    "starfruit": [
+      847,
+      903,
+      911,
+      974,
+      1031,
+      1047,
+      1052,
+      1059,
+      1067,
+      1080
+    ]
+  },
+  "results": [
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "apple",
+      "traj_id": 5,
+      "mse": 0.01058020463758911,
+      "mae": 0.0569753800742382
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "apple",
+      "traj_id": 10,
+      "mse": 0.014803590886177066,
+      "mae": 0.05809181061987656
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "apple",
+      "traj_id": 25,
+      "mse": 0.01124617910966091,
+      "mae": 0.052687694494791736
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "apple",
+      "traj_id": 71,
+      "mse": 0.016190690432258077,
+      "mae": 0.06092570743826987
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "apple",
+      "traj_id": 145,
+      "mse": 0.01766725272253515,
+      "mae": 0.06884086056538384
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "apple",
+      "traj_id": 146,
+      "mse": 0.011705802176703967,
+      "mae": 0.06021331180248231
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "apple",
+      "traj_id": 198,
+      "mse": 0.01328963345920297,
+      "mae": 0.06162054082820322
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "apple",
+      "traj_id": 201,
+      "mse": 0.016679712476659166,
+      "mae": 0.06645503739646179
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "apple",
+      "traj_id": 255,
+      "mse": 0.02138410084901366,
+      "mae": 0.07008869434994097
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "apple",
+      "traj_id": 270,
+      "mse": 0.01288389344588763,
+      "mae": 0.059726037526559306
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "pear",
+      "traj_id": 326,
+      "mse": 0.02117355324883118,
+      "mae": 0.07996326488206462
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "pear",
+      "traj_id": 404,
+      "mse": 0.010471736230548827,
+      "mae": 0.05531056071989516
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "pear",
+      "traj_id": 416,
+      "mse": 0.014244897072373603,
+      "mae": 0.06797494142071141
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "pear",
+      "traj_id": 427,
+      "mse": 0.010038845453126808,
+      "mae": 0.05127313645941317
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "pear",
+      "traj_id": 435,
+      "mse": 0.015320488653538486,
+      "mae": 0.059665049857487454
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "pear",
+      "traj_id": 436,
+      "mse": 0.010471088086245238,
+      "mae": 0.051805601662730606
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "pear",
+      "traj_id": 452,
+      "mse": 0.012952548351501173,
+      "mae": 0.06301864050051842
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "pear",
+      "traj_id": 487,
+      "mse": 0.016384879641210617,
+      "mae": 0.0653401780079972
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "pear",
+      "traj_id": 514,
+      "mse": 0.018530424448182814,
+      "mae": 0.06333042104476934
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "pear",
+      "traj_id": 546,
+      "mse": 0.00865681132010711,
+      "mae": 0.052943631589590395
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "grapes",
+      "traj_id": 585,
+      "mse": 0.01345769328960915,
+      "mae": 0.057425230929305744
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "grapes",
+      "traj_id": 588,
+      "mse": 0.02651409804051813,
+      "mae": 0.07096525473159715
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "grapes",
+      "traj_id": 603,
+      "mse": 0.03057685743806787,
+      "mae": 0.08311888156103019
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "grapes",
+      "traj_id": 619,
+      "mse": 0.0203193742744479,
+      "mae": 0.06705036702836971
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "grapes",
+      "traj_id": 629,
+      "mse": 0.011097518819981115,
+      "mae": 0.055828638260673864
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "grapes",
+      "traj_id": 637,
+      "mse": 0.029067831579992456,
+      "mae": 0.08358496209749953
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "grapes",
+      "traj_id": 651,
+      "mse": 0.014425375649715326,
+      "mae": 0.060658742982865915
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "grapes",
+      "traj_id": 704,
+      "mse": 0.01297609722560952,
+      "mae": 0.05763007263455296
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "grapes",
+      "traj_id": 790,
+      "mse": 0.016783794367828994,
+      "mae": 0.06607522959069344
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "grapes",
+      "traj_id": 791,
+      "mse": 0.01899937242369504,
+      "mae": 0.06877326957171762
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "starfruit",
+      "traj_id": 847,
+      "mse": 0.012747283596576345,
+      "mae": 0.05411733684047747
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "starfruit",
+      "traj_id": 903,
+      "mse": 0.012133754568386619,
+      "mae": 0.05712065383941755
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "starfruit",
+      "traj_id": 911,
+      "mse": 0.015588831691491181,
+      "mae": 0.06675284054674711
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "starfruit",
+      "traj_id": 974,
+      "mse": 0.014539649291071363,
+      "mae": 0.0629066898090761
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "starfruit",
+      "traj_id": 1031,
+      "mse": 0.014487789862426657,
+      "mae": 0.059504041449690105
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "starfruit",
+      "traj_id": 1047,
+      "mse": 0.010735018978508648,
+      "mae": 0.057083959723288585
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "starfruit",
+      "traj_id": 1052,
+      "mse": 0.017788010466627577,
+      "mae": 0.06810026824673199
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "starfruit",
+      "traj_id": 1059,
+      "mse": 0.01038038708997566,
+      "mae": 0.05746502449194003
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "starfruit",
+      "traj_id": 1067,
+      "mse": 0.02073266850526256,
+      "mae": 0.07290833322110561
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "step": 1000,
+      "fruit": "starfruit",
+      "traj_id": 1080,
+      "mse": 0.010969842773271657,
+      "mae": 0.053502596753156904
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "apple",
+      "traj_id": 5,
+      "mse": 0.01382596310824647,
+      "mae": 0.04824956572272108
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "apple",
+      "traj_id": 10,
+      "mse": 0.006384689305019109,
+      "mae": 0.04079168882584311
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "apple",
+      "traj_id": 25,
+      "mse": 0.005734961127228698,
+      "mae": 0.03549630333473016
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "apple",
+      "traj_id": 71,
+      "mse": 0.007001806962092287,
+      "mae": 0.03627239917720185
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "apple",
+      "traj_id": 145,
+      "mse": 0.009533659634087352,
+      "mae": 0.047347133203483174
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "apple",
+      "traj_id": 146,
+      "mse": 0.007880418099671766,
+      "mae": 0.04217961002199072
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "apple",
+      "traj_id": 198,
+      "mse": 0.010899339666334874,
+      "mae": 0.046895301241312505
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "apple",
+      "traj_id": 201,
+      "mse": 0.01259237307648961,
+      "mae": 0.046444244876875464
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "apple",
+      "traj_id": 255,
+      "mse": 0.013983600190917546,
+      "mae": 0.04692028272177961
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "apple",
+      "traj_id": 270,
+      "mse": 0.011419461142477714,
+      "mae": 0.0472732706465739
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "pear",
+      "traj_id": 326,
+      "mse": 0.023224121230615347,
+      "mae": 0.06213060879889158
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "pear",
+      "traj_id": 404,
+      "mse": 0.020559571072139585,
+      "mae": 0.05642462438001405
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "pear",
+      "traj_id": 416,
+      "mse": 0.016403303210081304,
+      "mae": 0.049735960205801795
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "pear",
+      "traj_id": 427,
+      "mse": 0.010066945106931222,
+      "mae": 0.04031189691476316
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "pear",
+      "traj_id": 435,
+      "mse": 0.016205469109041987,
+      "mae": 0.04930324071801746
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "pear",
+      "traj_id": 436,
+      "mse": 0.014116429057045849,
+      "mae": 0.04021340860589517
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "pear",
+      "traj_id": 452,
+      "mse": 0.018905683701348538,
+      "mae": 0.05538787401275659
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "pear",
+      "traj_id": 487,
+      "mse": 0.005673887567997178,
+      "mae": 0.03726146510982067
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "pear",
+      "traj_id": 514,
+      "mse": 0.006931255339805575,
+      "mae": 0.03781573148490744
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "pear",
+      "traj_id": 546,
+      "mse": 0.0038038453874511455,
+      "mae": 0.03292112000125278
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "grapes",
+      "traj_id": 585,
+      "mse": 0.013589589893204116,
+      "mae": 0.04672670916208037
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "grapes",
+      "traj_id": 588,
+      "mse": 0.01611515210505648,
+      "mae": 0.04993087616160015
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "grapes",
+      "traj_id": 603,
+      "mse": 0.018679908353062335,
+      "mae": 0.060736973779971705
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "grapes",
+      "traj_id": 619,
+      "mse": 0.01144118628842721,
+      "mae": 0.04856099830291777
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "grapes",
+      "traj_id": 629,
+      "mse": 0.007551364091781437,
+      "mae": 0.03972851621818892
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "grapes",
+      "traj_id": 637,
+      "mse": 0.014405329549494505,
+      "mae": 0.04814505936946406
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "grapes",
+      "traj_id": 651,
+      "mse": 0.005850500583751651,
+      "mae": 0.03719583808545436
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "grapes",
+      "traj_id": 704,
+      "mse": 0.010090336210810166,
+      "mae": 0.047082289653416584
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "grapes",
+      "traj_id": 790,
+      "mse": 0.0031303161837373614,
+      "mae": 0.02990490095685609
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "grapes",
+      "traj_id": 791,
+      "mse": 0.007632026943052903,
+      "mae": 0.037449133392479454
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "starfruit",
+      "traj_id": 847,
+      "mse": 0.015050752550624241,
+      "mae": 0.044702884476503744
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "starfruit",
+      "traj_id": 903,
+      "mse": 0.01261630965393254,
+      "mae": 0.05217660752350383
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "starfruit",
+      "traj_id": 911,
+      "mse": 0.008656326776154938,
+      "mae": 0.03923527103293076
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "starfruit",
+      "traj_id": 974,
+      "mse": 0.009133827465788301,
+      "mae": 0.04576889284594098
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "starfruit",
+      "traj_id": 1031,
+      "mse": 0.007286636547319307,
+      "mae": 0.039981352942728275
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "starfruit",
+      "traj_id": 1047,
+      "mse": 0.016238452284943736,
+      "mae": 0.05262038032777219
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "starfruit",
+      "traj_id": 1052,
+      "mse": 0.010867735606800153,
+      "mae": 0.05172184334071457
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "starfruit",
+      "traj_id": 1059,
+      "mse": 0.007267508540237092,
+      "mae": 0.0406453164779523
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "starfruit",
+      "traj_id": 1067,
+      "mse": 0.024040515355389137,
+      "mae": 0.06860049985273016
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "step": 4000,
+      "fruit": "starfruit",
+      "traj_id": 1080,
+      "mse": 0.0049611463348996285,
+      "mae": 0.03423880701801615
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "apple",
+      "traj_id": 5,
+      "mse": 0.01471600403671913,
+      "mae": 0.0540763620824757
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "apple",
+      "traj_id": 10,
+      "mse": 0.012807170932105413,
+      "mae": 0.050773643324495285
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "apple",
+      "traj_id": 25,
+      "mse": 0.006082684899401185,
+      "mae": 0.03578376787351468
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "apple",
+      "traj_id": 71,
+      "mse": 0.009234518460502964,
+      "mae": 0.039884306249032005
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "apple",
+      "traj_id": 145,
+      "mse": 0.006822075660963243,
+      "mae": 0.04230386568123924
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "apple",
+      "traj_id": 146,
+      "mse": 0.01609598718559123,
+      "mae": 0.05467117694144845
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "apple",
+      "traj_id": 198,
+      "mse": 0.006765260491311894,
+      "mae": 0.03634109425661413
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "apple",
+      "traj_id": 201,
+      "mse": 0.012600140298237958,
+      "mae": 0.047620322187305664
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "apple",
+      "traj_id": 255,
+      "mse": 0.004184988494799452,
+      "mae": 0.03275020327694885
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "apple",
+      "traj_id": 270,
+      "mse": 0.006880825625872645,
+      "mae": 0.03919003899472543
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "pear",
+      "traj_id": 326,
+      "mse": 0.04749625411352919,
+      "mae": 0.09478325547921185
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "pear",
+      "traj_id": 404,
+      "mse": 0.01326441945863866,
+      "mae": 0.04203342035779871
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "pear",
+      "traj_id": 416,
+      "mse": 0.008819157855692388,
+      "mae": 0.04192983039331903
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "pear",
+      "traj_id": 427,
+      "mse": 0.011474356857814559,
+      "mae": 0.04528022405884943
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "pear",
+      "traj_id": 435,
+      "mse": 0.007914797300137206,
+      "mae": 0.03568614375929709
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "pear",
+      "traj_id": 436,
+      "mse": 0.004799500881358317,
+      "mae": 0.03223905415844007
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "pear",
+      "traj_id": 452,
+      "mse": 0.017345048028181327,
+      "mae": 0.05913727040841575
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "pear",
+      "traj_id": 487,
+      "mse": 0.01512655274691759,
+      "mae": 0.04764695166552197
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "pear",
+      "traj_id": 514,
+      "mse": 0.017086387497436926,
+      "mae": 0.052827041506528664
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "pear",
+      "traj_id": 546,
+      "mse": 0.039092728938434074,
+      "mae": 0.08795507986209487
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "grapes",
+      "traj_id": 585,
+      "mse": 0.01125843922899314,
+      "mae": 0.048065786885579345
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "grapes",
+      "traj_id": 588,
+      "mse": 0.006558880652633601,
+      "mae": 0.03722112986629978
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "grapes",
+      "traj_id": 603,
+      "mse": 0.02300016509789308,
+      "mae": 0.06934048031620817
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "grapes",
+      "traj_id": 619,
+      "mse": 0.018957167636763316,
+      "mae": 0.054908223670723344
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "grapes",
+      "traj_id": 629,
+      "mse": 0.012276424823745148,
+      "mae": 0.048116774695612125
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "grapes",
+      "traj_id": 637,
+      "mse": 0.022505563518514633,
+      "mae": 0.05773462708936936
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "grapes",
+      "traj_id": 651,
+      "mse": 0.0055666128153012825,
+      "mae": 0.03363327624870678
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "grapes",
+      "traj_id": 704,
+      "mse": 0.008826607260058253,
+      "mae": 0.04133974307558287
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "grapes",
+      "traj_id": 790,
+      "mse": 0.01285854599936713,
+      "mae": 0.04888689190798451
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "grapes",
+      "traj_id": 791,
+      "mse": 0.008977806184446812,
+      "mae": 0.04177541514031819
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "starfruit",
+      "traj_id": 847,
+      "mse": 0.008410168352715615,
+      "mae": 0.037554735856346444
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "starfruit",
+      "traj_id": 903,
+      "mse": 0.027149027684212526,
+      "mae": 0.06701252500926153
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "starfruit",
+      "traj_id": 911,
+      "mse": 0.017021085419549806,
+      "mae": 0.04658961233345134
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "starfruit",
+      "traj_id": 974,
+      "mse": 0.006180024882793068,
+      "mae": 0.03770724277807569
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "starfruit",
+      "traj_id": 1031,
+      "mse": 0.019379557623318035,
+      "mae": 0.05034803374181719
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "starfruit",
+      "traj_id": 1047,
+      "mse": 0.0265285027254666,
+      "mae": 0.078495246613093
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "starfruit",
+      "traj_id": 1052,
+      "mse": 0.024566824005168235,
+      "mae": 0.07160613420450508
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "starfruit",
+      "traj_id": 1059,
+      "mse": 0.013155689544449723,
+      "mae": 0.05228865267620121
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "starfruit",
+      "traj_id": 1067,
+      "mse": 0.027654090677574916,
+      "mae": 0.07889991070530836
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "step": 5000,
+      "fruit": "starfruit",
+      "traj_id": 1080,
+      "mse": 0.007009305817809905,
+      "mae": 0.03583768746780684
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "apple",
+      "traj_id": 5,
+      "mse": 0.016995687007431988,
+      "mae": 0.05128308288610382
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "apple",
+      "traj_id": 10,
+      "mse": 0.006843772397141148,
+      "mae": 0.03768831891528798
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "apple",
+      "traj_id": 25,
+      "mse": 0.007452869918608172,
+      "mae": 0.040639610142686
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "apple",
+      "traj_id": 71,
+      "mse": 0.0032763616850969525,
+      "mae": 0.028722591897800655
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "apple",
+      "traj_id": 145,
+      "mse": 0.008541299934049205,
+      "mae": 0.04284287827099673
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "apple",
+      "traj_id": 146,
+      "mse": 0.005641050190197057,
+      "mae": 0.03918584667677269
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "apple",
+      "traj_id": 198,
+      "mse": 0.016635921437404225,
+      "mae": 0.057245771572572546
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "apple",
+      "traj_id": 201,
+      "mse": 0.012328956380741923,
+      "mae": 0.048045201525605194
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "apple",
+      "traj_id": 255,
+      "mse": 0.008314674747802868,
+      "mae": 0.0382849334464023
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "apple",
+      "traj_id": 270,
+      "mse": 0.004667996515133846,
+      "mae": 0.03270844181747758
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "pear",
+      "traj_id": 326,
+      "mse": 0.016184836332390106,
+      "mae": 0.05279785438117314
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "pear",
+      "traj_id": 404,
+      "mse": 0.0069603130860583255,
+      "mae": 0.03719699084288259
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "pear",
+      "traj_id": 416,
+      "mse": 0.01371830190506905,
+      "mae": 0.04469310684155303
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "pear",
+      "traj_id": 427,
+      "mse": 0.004163102045227154,
+      "mae": 0.032114480517784524
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "pear",
+      "traj_id": 435,
+      "mse": 0.009242575064933381,
+      "mae": 0.044997436308758874
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "pear",
+      "traj_id": 436,
+      "mse": 0.016659556171769493,
+      "mae": 0.04850372808403168
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "pear",
+      "traj_id": 452,
+      "mse": 0.027058664197083585,
+      "mae": 0.06909744471880222
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "pear",
+      "traj_id": 487,
+      "mse": 0.0032503057328392383,
+      "mae": 0.026548379837515294
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "pear",
+      "traj_id": 514,
+      "mse": 0.0075307346756177595,
+      "mae": 0.042874293092085
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "pear",
+      "traj_id": 546,
+      "mse": 0.01429790588584338,
+      "mae": 0.04934161342298552
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "grapes",
+      "traj_id": 585,
+      "mse": 0.008774727384666375,
+      "mae": 0.04048508750848446
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "grapes",
+      "traj_id": 588,
+      "mse": 0.014134085650676262,
+      "mae": 0.04417446873094548
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "grapes",
+      "traj_id": 603,
+      "mse": 0.029432915183771696,
+      "mae": 0.0797404359406836
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "grapes",
+      "traj_id": 619,
+      "mse": 0.005533099759896073,
+      "mae": 0.03237582797616237
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "grapes",
+      "traj_id": 629,
+      "mse": 0.011423502459883907,
+      "mae": 0.04697794354869556
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "grapes",
+      "traj_id": 637,
+      "mse": 0.009504214420438754,
+      "mae": 0.04770562959437994
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "grapes",
+      "traj_id": 651,
+      "mse": 0.009374272341819898,
+      "mae": 0.043693583266210506
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "grapes",
+      "traj_id": 704,
+      "mse": 0.007418255275505575,
+      "mae": 0.04006033872331816
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "grapes",
+      "traj_id": 790,
+      "mse": 0.004941190603710666,
+      "mae": 0.030416072237632198
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "grapes",
+      "traj_id": 791,
+      "mse": 0.00986366595024855,
+      "mae": 0.04036764617556681
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "starfruit",
+      "traj_id": 847,
+      "mse": 0.015156061178915112,
+      "mae": 0.055182392338413225
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "starfruit",
+      "traj_id": 903,
+      "mse": 0.011507258580932463,
+      "mae": 0.0446561531929406
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "starfruit",
+      "traj_id": 911,
+      "mse": 0.01194922273795815,
+      "mae": 0.046954885515698284
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "starfruit",
+      "traj_id": 974,
+      "mse": 0.008397115884058804,
+      "mae": 0.03943424893388621
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "starfruit",
+      "traj_id": 1031,
+      "mse": 0.006904214067121675,
+      "mae": 0.03840779136443204
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "starfruit",
+      "traj_id": 1047,
+      "mse": 0.019666116228412172,
+      "mae": 0.06174751338446239
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "starfruit",
+      "traj_id": 1052,
+      "mse": 0.013841610108950188,
+      "mae": 0.05297381045882606
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "starfruit",
+      "traj_id": 1059,
+      "mse": 0.006104224455433355,
+      "mae": 0.03355445883408994
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "starfruit",
+      "traj_id": 1067,
+      "mse": 0.015432309716512875,
+      "mae": 0.05705889950715636
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "step": 6000,
+      "fruit": "starfruit",
+      "traj_id": 1080,
+      "mse": 0.007311301336480616,
+      "mae": 0.03605424481711533
+    }
+  ]
+}
